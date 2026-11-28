@@ -72,6 +72,23 @@ Features include:
 
 ➡️ [Explore the P.003 project repository](https://github.com/GSAS-LABS/P.003)
 
+### 📈 P.007 — OLED Stock Ticker
+
+![Status](https://img.shields.io/badge/Status-Ready-brightgreen)
+
+A compact, desk-friendly stock ticker based on the Seeed XIAO ESP32-C6.
+
+Features include:
+
+- Live quotes and daily price-history sparkline
+- 1.5" 128×128 OLED (SH1107) display
+- Wi-Fi connectivity with automatic reconnection
+- Self-hosted FastAPI backend (Docker)
+- Two buttons for ticker navigation
+- Custom KiCad schematic
+
+➡️ [Explore the P.007 project repository](https://github.com/GSAS-LABS/P.007)
+
 ---
 
 # 📜 Licensing Philosophy
